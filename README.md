@@ -1,6 +1,6 @@
 # SpendSmart - Student Daily Expense Tracker
 
-SpendSmart is a user-centric mobile application UI designed to empower university students to take control of their personal finances. Developed as a solution for **ICT 3301: Human Computer Interaction**, this project focuses on simplifying expense tracking and budget management through intuitive design.
+SpendSmart is a mobile app UI that helps students take charge of their money, from daily canteen lunches to monthly boarding rent. Users can log an expense in a few taps, sort it by category and set monthly budgets that suit their lifestyle. Visual reports show where the money goes, and timely alerts warn users when they're close to their limit. With its clean green design and simple navigation, SpendSmart makes budgeting feel easy rather than like a chore.
 
 ##  Project Overview
 In India, many undergraduates face financial stress due to a lack of simple tools to track their monthly allowances. SpendSmart addresses this by providing a quick, frictionless interface to log daily expenses and monitor budget limits in real-time.
