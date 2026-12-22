@@ -16,10 +16,11 @@ Alert System: Visual warnings when approaching budget limits.
 
 ### Interaction Demo
 
-https://github.com/user-attachments/assets/e57d2cfb-0ef7-4477-9e0e-7eb51bf75ab8
+https://github.com/user-attachments/assets/d6c12414-6f4c-4ceb-a81a-7b7206776c2e
 
 ### Core Screens
-https://github.com/user-attachments/assets/75b5df3f-0e73-4265-94a2-4fccfcf5eb90
+
+https://github.com/user-attachments/assets/810b8fb3-7fd7-4c3a-a437-3785e2ba2510
 
 ## Design Tool : Figma  
 https://www.figma.com/design/iVhb8jHHrVO1O5uwmD7pXk/spend-smart?node-id=0-1&p=f&t=wq8tlQXQSoqn7OAS-0  
