@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/d6c12414-6f4c-4ceb-a81a-7b7206776c2e
 https://github.com/user-attachments/assets/810b8fb3-7fd7-4c3a-a437-3785e2ba2510
 
 ## Design Tool : Figma  
-https://www.figma.com/design/iVhb8jHHrVO1O5uwmD7pXk/spend-smart?node-id=0-1&p=f&t=wq8tlQXQSoqn7OAS-0  
+https://www.figma.com/design/StPtlMJtXqNnlqzDPqmcOX/spend-smart?node-id=0-1&t=ZuummMaOC8Yloys0-1
 
 
 
