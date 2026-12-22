@@ -6,7 +6,8 @@ SpendSmart is a user-centric mobile application UI designed to empower universit
 In Sri Lanka, many undergraduates face financial stress due to a lack of simple tools to track their monthly allowances. SpendSmart addresses this by providing a quick, frictionless interface to log daily expenses and monitor budget limits in real-time.
 
 ## Design Process (HCI Focus)
- <img width="1890" height="527" alt="Spend_smart" src="https://github.com/user-attachments/assets/faabac8e-9e66-4777-895f-f36f9a95c286" />
+<img width="4247" height="967" alt="spend smart" src="https://github.com/user-attachments/assets/6dc0f891-03fc-431d-b757-2e2371e929cc" />
+
  
 Dashboard: Real-time budget progress bar and recent expenses.
 Add Expense:Num-pad based fast entry with category selection.
