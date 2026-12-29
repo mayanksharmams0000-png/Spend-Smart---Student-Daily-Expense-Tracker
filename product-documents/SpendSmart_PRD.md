@@ -7,7 +7,7 @@
 | Current stage | Interactive Figma prototype; no application has been developed |
 | Status | Draft for review |
 | Date | 29 December 2026 |
-| Companion documents | [User Stories](SpendSmart_User_Stories_v1.3.md) · [Product Workflows](SpendSmart_Product_Workflows_v1.3.md) |
+| Companion documents | [User Stories](SpendSmart_User_Stories.md) · [Product Workflows](SpendSmart_Product_Workflows.md) |
 
 ---
 
