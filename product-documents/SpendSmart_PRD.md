@@ -6,7 +6,6 @@
 | Platform | Mobile app (Android/iOS not yet decided) |
 | Current stage | Interactive Figma prototype; no application has been developed |
 | Status | Draft for review |
-| Date | 29 December 2026 |
 | Companion documents | [User Stories](SpendSmart_User_Stories.md) · [Product Workflows](SpendSmart_Product_Workflows.md) |
 
 ---
