@@ -1,6 +1,6 @@
 # SpendSmart – Product Workflows, Version 1.3
 
-**Sources:** [PRD v1.3](SpendSmart_PRD.md) · [User Stories v1.3](SpendSmart_User_Stories.md) · **Date:** 29 December 2026
+**Sources:** [PRD v1.3](SpendSmart_PRD.md) · [User Stories v1.3](SpendSmart_User_Stories.md) · 
 
 **[P]** = visible screen or demonstrated path · **[R]** = proposed. In diagrams, **solid arrows are [P]** and **dotted arrows are [R]**. A [P] path does not save or calculate anything.
 
