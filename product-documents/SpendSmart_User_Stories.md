@@ -1,6 +1,6 @@
 # SpendSmart – User Stories and Acceptance Criteria, Version 1.3
 
-**Source:** [PRD v1.3](SpendSmart_PRD.md) · **Workflows:** [v1.3](SpendSmart_Product_Workflows.md) · **Date:** 29 December 2026
+**Source:** [PRD v1.3](SpendSmart_PRD.md) · **Workflows:** [v1.3](SpendSmart_Product_Workflows.md) ·
 
 SpendSmart is a Figma prototype. All acceptance criteria describe **proposed behaviour**.
 
